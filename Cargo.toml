@@ -1,6 +1,6 @@
 [package]
 name = "brows"
-version = "2026.8.1400"
+version = "2027.1.100"
 authors = ["Madis Liias <madisliias@gmail.com>"]
 edition = "2024"
 description = "brows"
